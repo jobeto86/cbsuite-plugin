@@ -1,7 +1,7 @@
 {
   "name": "cb-inteligencia",
   "interface": {
-    "displayName": "CB Inteligencia"
+    "displayName": "CBInteligencia"
   },
   "plugins": [
     {

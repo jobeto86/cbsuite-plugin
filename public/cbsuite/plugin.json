@@ -3,7 +3,7 @@
   "version": "0.1.5",
   "description": "Consulta y registra operaciones comerciales de CBSuite: ventas, clientes, inventario, compras, caja y cobranza.",
   "author": {
-    "name": "CB Inteligencia",
+    "name": "CBInteligencia",
     "url": "https://cbinteligencia.com"
   },
   "repository": "https://github.com/jobeto86/cbsuite-plugin",
@@ -18,7 +18,7 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "CBSuite",
+        "displayName": "CBSuite ERP",
         "shortDescription": "Your ERP in natural language",
         "longDescription": "CBSuite connects your existing ERP account so you can review sales, find customers, check inventory, track purchases, view cash balances, and follow up on outstanding customer balances. You can create sales and purchases, record payments already received or made, and save collection follow-ups when you ask. An explicit, complete request is carried out; it asks only if data is missing or the request is ambiguous.\n\nThis initial public version supports commercial operations. It does not provide tax invoicing, official identity-document handling, or file uploads and downloads. Access is limited to the companies and permissions assigned to your CBSuite account. The plugin records payments in the ERP; it does not transfer money or charge bank cards.",
         "developerName": "JOSE ROBERTO RAMIREZ AGUILAR",

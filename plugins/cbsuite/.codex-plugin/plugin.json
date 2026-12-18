@@ -3,7 +3,7 @@
   "version": "0.1.6",
   "description": "Opera CBSuite ERP en lenguaje natural: ventas, facturación, clientes, inventario, compras, caja, cobranza y soporte.",
   "author": {
-    "name": "CB Inteligencia",
+    "name": "CBInteligencia",
     "url": "https://cbinteligencia.com"
   },
   "repository": "https://github.com/jobeto86/cbsuite-plugin",
@@ -11,10 +11,10 @@
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "CBSuite",
+    "displayName": "CBSuite ERP",
     "shortDescription": "Tu ERP en lenguaje natural",
     "longDescription": "Consulta ventas, clientes, inventario, compras, caja y cobranza de CBSuite, y reporta fallas al equipo de soporte. Una orden explícita y completa se ejecuta; solo pregunta si falta un dato o es ambigua.",
-    "developerName": "CB Inteligencia",
+    "developerName": "CBInteligencia",
     "category": "Productivity",
     "capabilities": ["Interactive", "Read", "Write"],
     "websiteURL": "https://cbinteligencia.com",

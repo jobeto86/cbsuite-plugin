@@ -1,10 +1,10 @@
 {
   "name": "cbsuite",
-  "displayName": "CBSuite",
+  "displayName": "CBSuite ERP",
   "version": "0.1.6",
   "description": "Consulta y opera tu ERP CBSuite: ventas, facturación, clientes, inventario, compras, caja, cobranza y reportes según los permisos de tu cuenta.",
   "author": {
-    "name": "CB Inteligencia",
+    "name": "CBInteligencia",
     "url": "https://cbinteligencia.com"
   },
   "homepage": "https://cbinteligencia.com",
